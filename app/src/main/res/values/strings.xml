@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ouroboros Apex</string>
+    <string name="accessibility_service_label">Ouroboros Apex Controller</string>
+    <string name="accessibility_service_description">Grants Ouroboros Apex full device control for autonomous operation, hands-free trading, and biometric-gated execution.</string>
+    <string name="notification_channel_id">ouroboros_apex_channel</string>
+    <string name="notification_channel_name">Ouroboros Apex</string>
+    <string name="notification_foreground_title">Apex Mainframe Active</string>
+    <string name="notification_foreground_text">Sovereign intelligence online. Monitoring all systems.</string>
+</resources>

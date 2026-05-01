@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="apex_black">#080808</color>
+    <color name="apex_dark">#111111</color>
+    <color name="apex_gold">#FFD700</color>
+    <color name="apex_amber">#FFA500</color>
+    <color name="apex_white">#FFFFFF</color>
+    <color name="apex_red">#FF3B30</color>
+    <color name="apex_blue">#1E90FF</color>
+    <color name="apex_green">#00FF88</color>
+</resources>

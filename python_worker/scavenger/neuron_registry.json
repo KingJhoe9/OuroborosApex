@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Groq",
+    "baseUrl": "https://api.groq.com/openai/v1",
+    "model": "llama3-70b-8192",
+    "apiKey": "gsk_REPLACE_WITH_REAL_KEY",
+    "priority": 2,
+    "status": "ACTIVE",
+    "latency_ms": 0,
+    "failCount": 0
+  },
+  {
+    "name": "Gemini Flash",
+    "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai",
+    "model": "gemini-2.0-flash",
+    "apiKey": "AIza_REPLACE_WITH_REAL_KEY",
+    "priority": 3,
+    "status": "ACTIVE",
+    "latency_ms": 0,
+    "failCount": 0
+  },
+  {
+    "name": "OpenRouter",
+    "baseUrl": "https://openrouter.ai/api/v1",
+    "model": "meta-llama/llama-3.1-70b-instruct:free",
+    "apiKey": "sk-or-REPLACE_WITH_REAL_KEY",
+    "priority": 7,
+    "status": "ACTIVE",
+    "latency_ms": 0,
+    "failCount": 0
+  }
+]
